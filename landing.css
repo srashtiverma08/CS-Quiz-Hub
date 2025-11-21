@@ -1,0 +1,208 @@
+header{
+   /* background-color: rgb(15, 15, 15);*/
+    padding-left: 30px;
+    color: black;
+
+}
+body{
+    margin: 0%;
+    padding: 10px;
+
+}
+.logo{
+    display: flex;
+    justify-content: space-between;
+
+}
+.nav{
+    list-style-type: none;
+    display: flex;
+    width: fit-content;
+    margin: 0%;
+    padding-right: 10px;
+}
+li a{
+    padding-right: 10px;
+    text-decoration: none;
+    color: black;
+}
+main{
+    /*background: linear-gradient(rgb(255, 250, 250)50%, rgb(151, 209, 219));*/
+    background: radial-gradient(rgb(255, 250, 250)50%, rgb(151, 209, 219));
+    height: 630px;
+}
+.aside1{
+    padding: 30px;
+    padding-top: 55px;
+    width: 50%;
+    height: 200px;
+}
+.aside1 h2{
+    font-size: 40px;
+    font-weight: 800;
+    margin: 0%;
+}
+.aside1 p{
+    font-size: 20px;
+    font-weight: 300;
+}
+.aside1 button{
+    padding: 10px;
+    background-color: #7494ec;
+    color: #fff;
+    cursor: pointer;
+    width: 100px;
+    border-radius: 10px;
+    border: 5px black;
+    box-shadow: 0 8px 16px 0 rgb(28, 121, 150);
+}
+.aside1 button:hover{
+    background-color: #2b468f;
+    transform: scale(1.1);
+    transition: .5s ease;
+}
+.aside1 a{
+    text-decoration: none;
+    color: black;
+    border: none;
+}
+.aside1 a:hover{
+    color: #fff;
+}
+.container{
+    height: 300px;
+    margin: 30px;
+    width: 50%;
+    display: flex;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 8px 8px 8px  rgb(180, 174, 174);
+}
+.box1{
+    width: 30%;
+    background-color: #7494ec;
+    border-radius: 20px 0 0 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.box1 h2{
+    margin: 0%;
+}
+.box1 p{
+    margin: 0;
+    font-weight: 500;
+    color: #fff;
+}
+.box2{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    align-items: center;
+    justify-content: center;
+}
+.grid1{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    margin: 10px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px hsla(0, 0%, 47%, 0.212), 0 4px 6px #77777761;
+}
+.grid1:hover{
+    background-color: #7494ec;
+    transform: scale(1.1);
+    transition: 0.3s ease;
+}
+.grid1 a{
+    text-decoration: none;
+    font-weight: 500;
+    color: blue;
+    
+}
+.grid1 a:hover{
+    color: #fff;
+}
+.active{
+    background-color: #7494ec;
+
+}
+.active a{
+    color: black;
+}
+.active a:hover{
+    color: blue;
+}
+.active:hover{
+    background-color: #fff;
+}
+.flip{
+    
+    perspective: 1000px;
+}
+.card{
+    width: 200px;
+    height: 250px;
+    transform-style: preserve-3d;
+    transition: transform 0.8s;
+    cursor: pointer;
+    font-size: 1rem;
+    position: relative;
+    left: 70%;
+    top: -75%;
+}
+.card img{
+    width: 200px;
+    height: 250px;
+    border-radius: 15px;
+    opacity: 0.6;
+}
+.visit{
+    width: 200px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    font-size: 30px; 
+}
+.visit h3{
+    margin: 0px;
+}
+.visit p{
+    font-size: 20px;
+}
+.card:hover{
+    transform: rotateY(180deg);
+    background-color: #7494ec;
+    border-radius: 15px;
+}
+.card .side{
+    position: absolute;
+    width: 200px;
+    height: 250px;
+    border-radius: 15px;
+    backface-visibility: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card .front{
+    border: 2p solid #0ff;
+    box-shadow: 0 0 15px rgb(223, 232, 233), 0 0 30px rgb(223, 199, 199);
+}
+.card .back{
+    transform: rotateY(180deg);
+    box-shadow: 0 0 15px rgb(223, 232, 233), 0 0 30px rgb(223, 199, 199);
+    color: #fff;
+    display: flex;
+    align-items: center; 
+}
+.card .back h2{
+    padding: 20px;
+
+}

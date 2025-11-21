@@ -1,0 +1,78 @@
+body{
+    background: radial-gradient(rgb(255, 250, 250)50%, rgb(151, 209, 219));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.container{
+    height: fit-content;
+    width: 800px;
+    background-color: white;
+    box-shadow: 8px 8px 8px  rgb(180, 174, 174);
+    margin-top: 15%;
+}
+.card-header{
+    width: 800px;
+    height: 100px;
+    background-color: #334b8a;
+    color: white;
+
+}
+.card-header h2{
+    padding: 10px;
+    margin: 0;
+    margin-bottom: 5px;
+}
+.card-header a{
+    background-color: white;
+    text-decoration: none;
+    color: #334b8a;
+    padding: 10px;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+.card-header a.active{
+    background-color: rgb(196, 91, 91);
+    color: white;
+}
+.card-body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+table{
+
+    border: 2px black;
+    width: 800px;
+    padding: 20px;
+    
+
+}
+.table-head{
+    padding: 10px;
+    height: 50px;
+}
+.table-head th{
+    padding: 10px;
+
+}
+.table-body{
+    padding: 10px;
+    text-align: center;
+}
+.table-body td{
+    padding: 10px;
+}
+th, tr, td{
+    border-bottom: 5px black;
+}
+.table-body a{
+    background-color: #334b8a;
+    text-decoration: none;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+    margin-left: 10px;
+}

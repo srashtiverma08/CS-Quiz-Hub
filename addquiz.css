@@ -1,0 +1,94 @@
+
+body{
+    background: radial-gradient(rgb(255, 250, 250)50%, rgb(151, 209, 219));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.container{
+    height: fit-content;
+    width: 500px;
+    background-color: white;
+    box-shadow: 8px 8px 8px  rgb(180, 174, 174);
+    margin-top: 5%;
+    border-radius: 5px;
+}
+.card-header{
+    width: 500px;
+    height: 100px;
+    background-color: #334b8a;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.card-header h2{
+    padding: 10px;
+    margin: 0%;
+}
+.card-header a{
+    background-color: white;
+    text-decoration: none;
+    color: #334b8a;
+    padding: 10px;
+    height: 20px;
+    border-radius: 5px;
+    margin-right: 10px;
+    
+}
+.card-header a.active{
+    background-color: rgb(196, 91, 91);
+    color: white;
+}
+.card-body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+form{
+    background-color: #fff;
+    height: 600px;
+    width: 600px;
+    display: flex;
+    box-shadow: 8px 8px 8px  rgb(180, 174, 174);
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 10px;
+}
+.card{
+    padding: 10px;
+    
+    margin: 2px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+input{
+    height: 30px;
+    padding-left: 10px;
+    border-radius: 5px;
+    background-color: #eee;
+    box-shadow: 8px 8px 8px  rgb(180, 174, 174);
+}
+select{
+    height: 30px;
+    padding-left: 10px;
+    border-radius: 5px;
+    background-color: #eee;
+    box-shadow: 8px 8px 8px  rgb(180, 174, 174);
+}
+label{
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+.add{
+    width: 50px;
+    padding: 5px;
+    background-color: #334b8a;
+    color: white;
+    
+}

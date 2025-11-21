@@ -1,0 +1,174 @@
+header{
+    padding: 10px;
+    margin: 0;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+body{
+    margin: 0%;
+    
+}
+.logo{
+    display: flex;
+    justify-content: space-between;
+
+}
+.nav{
+    list-style-type: none;
+    display: flex;
+    width: fit-content;
+    padding-right: 10px;
+    font-size: 25px;
+}
+li a{
+    padding-right: 10px;
+    text-decoration: none;
+    color: black;
+}
+main{
+    /*background-image: url(https://images.shiksha.com/mediadata/images/1614059491phpQHeA55.jpeg);
+    background: linear-gradient(90deg, #c0b3b3, #a6b4e0);;
+    background-repeat: no-repeat;*/
+    height: 750px;
+    background-size: 100% 750px;
+    /*opacity: 0.8;*/
+    position: relative;
+    background: linear-gradient(90deg, #e2e2e2, #c9d6ff);
+    /*background: radial-gradient(rgb(255, 250, 250)50%, rgb(151, 209, 219));*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    background-color: #7494ec;
+    width: 600px;
+    height:500px;
+    border: 2px solid #7494ec;
+    border-radius: 10px;
+    box-shadow: 8px 16px 16px  rgb(180, 174, 174);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+table{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 10px black;
+    font-size: 25px;
+    flex-direction: column;
+    
+}
+.start-btnn{
+    background-color: #25b34f;
+    color: #fff;
+    padding: 5px;
+    border-radius: 5px;
+}
+.start-btn{
+    background-color: #120947;
+    color: #fff;
+    padding: 5px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 15px;
+}
+th ,tr,td{
+    border-bottom: 1px  solid #950170;
+   /* background: #7494ec;*/
+
+   
+}
+tr{
+    width: 70px;
+    padding: 10px;
+}
+div{
+    position: relative;
+    top: 20px;
+    z-index: 4;
+}
+
+.tablehead{
+    padding: 10px;
+    margin-bottom: 20px;
+}
+td{
+    padding-right: 10px;
+
+
+}
+th{
+    padding-right: 10px;
+    width: 70px;
+
+}
+.popup-info{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 400px;
+    background: #fff;
+    border-radius: 6px;
+    padding: 10px 25px;
+    opacity: 0;
+    pointer-events: none;
+    transition: .3s ease; 
+
+}
+.popup-info.active{
+    opacity: 1;
+    pointer-events: auto;
+}
+.popup-info h2{
+    font-size: 50px;
+    color: #7494ec;
+}
+.popup-info .info{
+    display: inline-block;
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+    margin: 4px 0;
+}
+.popup-info .btn-group{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #999;
+    margin-top: 10px;
+    padding: 15px;
+}
+.popup-info .btn-group .info-btn{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 130px;
+    height: 45px;
+    background: #7494ec;
+    border: 2px solid #7494ec;
+    outline: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 600;
+    box-shadow: 0 0 10px rgba(0,0, 0, -1);
+    cursor: pointer;
+    transition: .5s;
+}
+.popup-info .btn-group .info-btn:nth-child(1){
+    background: transparent;
+    color: #5b77c5;
+}
+.popup-info .btn-group .info-btn:nth-child(1):hover{
+    background: #5b77c5;
+    color: #fff;
+}
+.popup-info .btn-group .info-btn:nth-child(2):hover{
+    background: #5b77c5;
+    border-color: #5b77c5;
+}
