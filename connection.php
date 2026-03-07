@@ -1,6 +1,6 @@
 <?php session_start();
 
-$servername= "localhost";
+$servername= "mysql.railway.app";
 $username= "root";
 $password= "";
 $database= "csquiz";
@@ -12,4 +12,5 @@ $conn= mysqli_connect($servername, $username, $password, $database);
 if($conn==false){
     die("sorry connection failed" .mysqli_connect_error()); 
 }
+
 ?>
